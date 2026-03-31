@@ -1,0 +1,8 @@
+app/dashboard/buses/page.tsx(5,21): error TS2307: Cannot find module '@/types' or its corresponding type declarations.
+app/demo/page.tsx(68,42): error TS2339: Property 'style' does not exist on type 'EventTarget'.
+app/demo/page.tsx(69,41): error TS2339: Property 'style' does not exist on type 'EventTarget'.
+app/demo/page.tsx(87,42): error TS2339: Property 'style' does not exist on type 'EventTarget'.
+app/demo/page.tsx(88,41): error TS2339: Property 'style' does not exist on type 'EventTarget'.
+app/mobile-test/page.tsx(11,10): error TS2739: Type '{}' is missing the following properties from type '{ onSearch: (query: string) => void; onQuickAction: (action: string) => void; }': onSearch, onQuickAction
+app/mobile-test/page.tsx(24,10): error TS2739: Type '{}' is missing the following properties from type '{ onBusSelect: (bus: BusInfo) => void; onViewAll: () => void; onNavigate: (page: string) => void; }': onBusSelect, onViewAll, onNavigate
+lib/routesUtils.ts(2,34): error TS2307: Cannot find module '@/types' or its corresponding type declarations.

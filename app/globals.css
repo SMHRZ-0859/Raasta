@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --foreground-rgb: 26, 21, 18;
+    --background-start-rgb: 248, 246, 242;
+    --background-end-rgb: 242, 238, 230;
+    --brand-500: 52 211 153; /* emerald-400 fallback */
+  }
+
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    color: rgb(var(--foreground-rgb));
+    background: linear-gradient(to bottom, transparent, rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
+    @apply antialiased selection:bg-emerald-500 selection:text-white min-h-screen text-[#1a1512];
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-md border border-white/40 shadow-glass;
+  }
+  
+  .glass-panel-dark {
+    @apply bg-slate-900/70 backdrop-blur-md border border-white/10 shadow-glass;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-emerald-600 to-teal-500;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .premium-shadow {
+    box-shadow: 0 40px 80px -15px rgba(26, 21, 18, 0.15);
+  }
+
+  .shadow-glass {
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply relative overflow-hidden bg-[#3d2b1f] text-white px-8 py-4 rounded-full font-bold shadow-xl hover:shadow-2xl hover:bg-[#2a1d15] hover:-translate-y-1 transition-all duration-300 active:scale-95 text-xs uppercase tracking-[0.2em];
+  }
+  
+  .btn-secondary {
+    @apply relative overflow-hidden bg-white text-[#1a1512] px-8 py-4 rounded-full font-bold shadow-md border border-[#1a1512]/10 hover:shadow-xl hover:border-[#1a1512]/30 transition-all duration-300 active:scale-95 text-xs uppercase tracking-[0.2em];
+  }
+
+  .card-premium {
+    @apply bg-white p-6 rounded-[2rem] shadow-sm border border-slate-100/50 hover:shadow-xl hover:-translate-y-2 transition-all duration-700;
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(1deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}

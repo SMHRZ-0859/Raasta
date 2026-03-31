@@ -1,0 +1,367 @@
+Route #: G 
+Stops: 
+Court Road,Cross Frere Road, Mohan Road, M.A Jinnah Road, Garden Road, National Super 
+Highway, Liaquatabad, Al-Azam Square 
+Route #: G-1 
+Stops: 
+Dockyard, Tower, Frere Road, Empress Market, M.A Jinnah Road, Guru Mandir, Liaquatabad, 
+Karimabad, Water Pump, Gulshan-e-Iqbal 
+Route #: G-10 
+Stops: 
+Orangi Town, Zia Chowk, Iqbal Market 11 1/2 Orangi, Islam Chowk, Orangi No. 5, Banaras 
+Chowk, Habib Bank, Petrol Pump, Nazimabad, Liaquatabad No. 10, Karimabad, Water Pump, 
+Sohrab Goth, N.I.P.A Chowrangi, Gulshan-e-Iqbal, Safari Park, Rabi City, Pahlwan Goth 
+Route #: G-11 
+Stops: 
+Yosuf Goth, Ittehad Town, New Saeedabad Police Training School, Hub River Road, Traffic 
+Police Kiask, Philips Company, Polytechnic, S.I.T.E Police Station, Bhawani Challi, Frontier Mor, 
+Badar Chowk, Orangi No. 4, Orangi No. 5, Metro Cinema, Banaras Chowk, Abdullah College, 
+Board Office, Bank Qtrs, Ziauddin Hospital, Moosa Colony, APWA Girls College, Karimabad, 
+Naseerabad, Telephone Exchange, Water Pump, City Garden, Moti Mehal, N.I.P.A, Safari Park, 
+GUlistan-e-Jouhar, Abdullah Appartments, Jouhar Square, Golden City, Pahlwan Goth Old Area, 
+Safoora Goth, Trauma Centre, Kiran Hospital 
+Route #: G-12 
+Stops: 
+Yaqoobabad, Orangi Town, Mansoor Nagar, Rahmat Chowk, Iqbal Market,Islam Chowk, Nishan
+e-Hyder Road No. 5, Bacha khan Chowk, Paposh Nagar,Nazimabad No. 1, Nazimabad No. 2, 
+Petrol Pump, Liaquatabad No. 10, HassanSquare, Urdu Science Collage, N.I.P.A, Sa 
+Route #: G-13 
+Stops: 
+Fareed Colony, 19-D Nai Abadi, Rasheedabad, Polictechnic College,Rasheed Textile Mills, 
+Banaras Chowk, Abdullah College, Board Office, Hyderi,Ziauddin Hospital, Liaquatabad No. 10, 
+Goharabad, Hassan Square, University Road 
+Route #: G-14 
+Stops: 
+Ittehad Town, Naiabadi, Fareed Colony, Faqir Colony, Mominabad, Frontier mor, Habib 
+Chowrangi, Valika mills, habib bank, Petrol Pump, Nazimabad, Liaquatabad No 10, Teen hatti, 
+P.I.B Colony, Jail Road, Shaheed millat Road, Baloch Colony, Qayumabad, Biscuit Factory, 
+Chamra Chowrangi, Sinfer Chowrangi, Shareefa Goth, Mansehra Colony, Dawood Chowrangi, 
+Sherpao Colony, Sessi Hospital, Cattel Colony 
+Route #: G-15 
+Stops: 
+Ittehad Town, naiabadi, Gulshan Ghazi, Fareed Colony, Urdu Chowk, Orangi No 5, Banaras 
+Chowk, Valika mills, Habib bank, Nazimabad, Liaquatabad No 10, Gharibabad, Ishaqabad bridgh, 
+Hassan square, University Road, Metrologecal Department, Gulistan-e-johar 
+Route #: G-17 
+Stops: 
+Gul City, Moach Goth, Ruby Turn, Saeedabad, Pareshan Chowk, Faqir Colony, Badar Chowk No 
+4, Badar Chowk No 5, Bacha khan Chowk, Abdullah college, Board office, Khayaban-e-shershah 
+soori Road, Hyderi, Sakhi Hasan, Nagan Chowrangi, Sohrab Goth, Shahrah Pakistan, Scout 
+Colony, Abul Hassan Isphahani Road, Safari Park, University, Safoora Goth, Gul City 
+Route #: G-19 
+Stops: 
+Al ahmed Town, Hub dam Road harri masjid, Manghopir, Kawari Colony, Baloch Colony, Qasba 
+mor, Bacha khan Chowk, Valika hospital, Habib bank, Bara Board, Jehangirabad, Golimar 
+Chowrangi, Liaquatabad No 10, Gharibabad, Hassan Square, University Road, N.I.P.A, Rashid 
+Minhas Road, Jalendhri Road, Pahlwan Goth, Gul City 
+Route #: G-21 
+Stops: 
+Pahalwan Goth, Safari Park, University Road, N.I.P.A, Hassan Square,Jail Road, Shaheed-e
+Millat Road, New Bridge Baloch Colony, New BundChowrangi, Bilal Chowrangi, Landhi, Babar 
+Market, Hospital Chowrangi, BhenseColony 
+Route #: G-25 
+Stops: 
+Gulistan-e-johar No. 10, Jauhar square, Drive-in-cinema, N.I.P.A, Samdani hospital, Yasinabad, 
+Aisha Manzil, Landhi kotal, Five star, North Nazimabad, Hyderi, Board office, Abdullah college, 
+Banaras Colony, Orangi No 4, Badar Hotel, Mominabad, Rasheedabad 
+Route #: G-4 
+Stops: 
+Karachi University, University Road, Hyderabad Colony, Sabilwala Mosque, Old Exhibition, M.A 
+Jinnah Road, Mir Karam Ali Talpur Road, 
+Route #: G-5 
+Stops: 
+Fisheries, Khadda Market, Memon Society, Mosa Lane, Lee Market, Old Haji Camp, Nishter 
+Road, Garden, Lasbella Chowk, Teen Hatti, Jail Road, Sabzi Mandi, Country club Road, 
+Gulshan-e-Iqbal, Rashd Minhas Road, Muscut Industries 
+Route #: G-6 
+Stops: 
+Karachi University, Sui Gas Terminus, Scout Colony, Rashid Minhas Road, Water Pump, Fedral 
+B. Area, Dastagir No. 16, Ayub Manzil, Hussainabad, Aliabad, Karimabad, Liaquatabad, Teen 
+Hatti, Goro Mandir, Purani Numaish, Tibet Centre, Jama Cloth Market, City Court, Tower, Punjabi 
+Club, Khoja Jamat Khana, Gulbai 
+Route #: G-7 
+Stops: 
+Mohajir Camp, Gulshan-e-Ghazi, Nai Abadi, Mohajir Camp No. 7, Mohajir Camp No. 8, 
+Shershah, Gulbai, Agra Taj, Tower, Bolton Market, Jama Cloth Market, M.A Jinnah, Numaish, 
+Khudadad Colony,Society Graveyard, Tariq Road, Bahadurabad, New Town, Sabzi Mandi, 
+Gulshan-e-Iqbal, University, Safoora Goth 
+Route #: G-8 
+Stops: 
+Metrological Office, Dhabi Bux Goth, Rustam Goth, Royal Stop, Juhar Square, Safari Park, 
+N.I.P.A Chowrangi, Aziz Bhatti Park, K.D.A Civic Centre, Sabzi Mandi, Jamshed Road, Goro 
+Mandir,7th Day Hospital, M.A Jinnah Road, City Court, Juna Market, Lee Market, Kharadar, 
+Jamat Khana, Kemari, Dak Khana, Masan Road, Sheeri jinnah College 
+Route #: G-9 
+Stops: 
+Ittehad Town, Nai Abadi, 19-D Qabrustan, Mohajir Camp No.7, Mohajir Camp No.4, Shershah, 
+Mira Naka, Chakiwara, Lee Market, Siddiq Wahab Road, Old Haji Camp, Lawrence Road, 
+Garden, Lasbela, Teen Hatti, Jail Road, Sabzi Mandi, Hassan Square, N.I.P.A, Safari Park, 
+Gulistan-e-Jouhar, Pahlwan Goth 
+Route #: Ghazi Coach 
+Stops: 
+Surjani Town Sector 7, Surjani Town Sector 8, Two Minutes Chowrangi, Kala School, Disco 
+Mour, Sindhi Hotel, Godhra, Power House, Sohrab Goth, Water Pump, Karimabad, Liaquatabad 
+No. 10, Hassan Square, New Town, Bahadurabad, Tariq Road, Society Qabristan, Shahrah-e
+Quaidin, Nursary, FTC, Jinnah Hospital, Cantt Station, Khaliquzaman Road, Saudi Embassy, 
+Clifton, 
+Route #: Ghulam Coach 
+Stops: 
+Bhense Colony, Labour Square, SASSI Hospital, Gulberg Textile Chowrangi, Dawood 
+Chowrangi, Quaidabad, Malir, Shahra-e-Faisal, Karsaz, H.I Rehmatullah Road, Stadium, Civic 
+Centre, Liaquatabad No. 10, Nazimabad, Petrol Pump, Habib Bank, Shershah, Gulbai, Ma 
+Route #: Gul Coach 
+Stops: 
+New Sabzi Mandi, Sohrab Goth, Abul Hassan Isphahani Road, Disco Bakery, Gulshan 
+Chowrangi, N.I.P.A, Civic Centre, Sabzi Mandi, Islamia College, Numaish, Saeed Manzil, Jama 
+Cloth, Tower, Gulbai, Shershah, Baldia Town, Saeedabad, Moach Goth, Naval Colony 
+Route #: Gulistan Coach 
+Stops: 
+Gulistan-e-Jauhar, Pehalwan Goth, Jauhar Square, Gulistan-e-Jauhar Block 17, Gulistan-e
+Jauhar Block 18, Rashid Minhas Road, N.I.P.A, Hassan Square, Sabzi Mandi, New Town, 
+Shaheed-e-Millat Chowrangi, Kashmir Road, Khudadad Colony, Mazar-e-Quaid, Numaish, M.A 
+Route #: H 
+Stops: 
+Lee Market, Harichandrai Road, Haji Camp, Lawrence Road, M.A Jinnah Road,Frere Road, 
+Court Road, Stretchen Road, Fatimah Jinnah Road, Invararity Road,Lucky Star Hotel, Jinnah 
+Hospital, Kala Pul, Korangi Road, Ibrahim Hyder 
+Route #: H-1 
+Stops: 
+Fleet Club, Iqbal Shaheed Road, Rafique Shaheed Road, Jinnah Hospital,Kala Pul, Korangi 
+Road 
+Route #: H-2 
+Stops: 
+Abro Salt Works, Ibrahim Hyder, Korangi Road, Defence Society, JinnahHospiutal, Fleet Club, 
+Mansfield, Shahra-e-Iraq, Dawood Pota Road, M.AJinnah Road, City Court, Juna Maket, Lee 
+Market, Kakri Ground, Agha KhanRoad, Khoja Jamat Khana, West Wharf, F 
+Route #: Hazara Coach 
+Stops: 
+Ruby Cinema, Ittehad Town, Islam Chowk, Frontier Colony, Metro, Habib Chowrangi, Habib 
+Bank, Petrol Pump, Liaquatabad No. 10, Teen Hatti, Goro Mandir, Numaish, Nursery, Gora 
+Qabrustan, Akther Colony, Korangi No. 1, Korangi No. 2, Korangi No. 3, Korangi No. 5, Dawood 
+Chowrangi, Muzafarabad 
+Route #: Illyas Coach 
+Stops: 
+Ittehad Town, Saeedabad Sector 4, Dabba Mour, Hub River Road, Shershah, Gulbai, Khoja 
+Jamat Khana, Qamar House, Shaheen Complex, PIDC House, Cantt, Post Office, Khaliq-us
+Zaman Road, Punjab Colony, Sunset Boulevard, Akhter Colony, Qayyumabad, Korangi Crossing, 
+Bhitai Colony, Korangi No.1, Korangi No.6, Landhi No.6 to No.1 
+Route #: Imran Coach 
+Stops: 
+Model Colony, Malir Halt, Shahra-e-Faisal, Shahra-e-Quaideen, Mazar-e-Quaid, M.A Jinnah 
+Road, Tower, Crown Cinema, Gulbai, Naval Colony, Madni Goth, Mauripur 
+Route #: International Friends Coach 
+Stops: 
+New Abadi, Rasheedabad, Labour Square, Site Police Station, Valika Mills, Habib Bank, 
+Nazimabad, Petrol Pump, Liaquatabad No. 10, Gharibabad, Hassan Square, Stadium, Karsaz, 
+P.A.F Airport, Quaidabad, Bhense Colony, Raziqabad, Pipri, Gulshan-e-Hadeed Phase 1 and 
+Phase 2 
+Route #: Ittehad Coach 
+Stops: 
+Surjani Town, KDA Office, Salim Centre, Nagan Chowrangi, Hyderi, Lasbella, M.A Jinnah Road, 
+Tower, Dockyard 
+Route #: Jawaid Coach 
+Stops: 
+Surjani Town Sector 11, Surjani Town Sector 5-A/2, Surjani Town Sector 5-A/3, Surjani Town 
+Sector 5-A/4, Bara Dari, Disco Mour, Nagan Chowrangi, Board Office, Petrol Pump, Liaquatabad 
+No. 10, Post Office, Liaquatabad, Teen Hatti, Goro Mandir, M.A Jinnah Road, Tower, PNSC 
+Building, Mai Kolachi Road, Boat Basin, Super Market, Abdullah Shah Ghazi Mazar, Saudi 
+Embassy, Gizri, Punjab Colony, Defence More, Qayyumabad, Korangi No. 1 and No. 5, Landhi 
+Chiragh Hotel, Baber Market, Quaidabad, Qazafi Town 
+Route #: Junaid Coach 
+Stops: 
+Landhi, Korangi Area, Dar-ul-Ulum, Nasir Colony, Qayyumabad, Shahra-e-Jam Sadiq Ali, Baloch 
+Colony, Shaheed-e-Millat Road, Jail Road, Teen Hatti, Post Office, Liaquatabad No. 10, Petrol 
+Pump, Board Office, Abdullah College, Banaras Road, Orangi No. 1, Qattar Hospital 
+Route #: K 
+Stops: 
+Station, I.I Chundrigar Road, M.R Kiyani Road, Mansfield, M.A JinnahRoad, Clayton Road, PIB 
+Colony, Frere Road, Preedy Station 
+Route #: K-1 
+Stops: 
+PIB Colony, Dangerai Road, New M.A Jinnah Road, Mazar-e-Quaid, OldExhibition, M.A Jinnah 
+Road, Tower, Dockyard 
+Route #: L 
+Stops: 
+New Town Mosque, Clifton Road, M.A Jinnah Road, Keamari 
+Route #: M-1 
+Stops: 
+Dockyard, Tower, M.A Jinnah Road, Mazar-e-Quaid, Shahra-e-Quaiden, Tariq Road, 
+Bahadurabad, Dhoraji Colony, Sailani Colony, Muhammad Ali Chowk, Shahra-e-Faisal, Baloch 
+Colony,Shaheed-e-Millat Road, Quyumabad 
+Route #: M-2 
+Stops: 
+Adamjee Road, Society, Jail Road, New M.A Jinnah Road, Mazar-e-Quaid, Old Exhibition, M.A 
+Jinnah Road, N.S.C Building 
+Route #: M-3 
+Stops: 
+Agra Taj Colony, Daryabad, Baghdadi P.S Noorabad, Shah Waliullah Road, Cafe Nawabad, 
+Enrollment Road, Jamat Khana, Tower, Mcleod Road, City Court, Juna Market, Lawrence Road, 
+K.M.C Workshop, Garden, Soldier Bazar, Goro Mandir, Shahra-e-Quaiden, Tariq Road, Cafe 
+Liberty, Bahadurabad, Kachi Memon Society, Dhoraji, Ghazi Salahuddin Road 
+Route #: M-4 
+Stops: 
+Masjid Adamjee Nagar, Dhoraji Colony, Bahadurabad, Soceity, Tariq Road, Society Office Goro 
+Mandir, Bandar Road, Tibet Building, Regal Chowk, Frere Road, Jama Cloth Market, Tower, 
+Keamari K.P.T Ground 
+Route #: Karachi Coach 
+Stops: 
+Gulshan-e-Hadeed Phase I, Gulshan-e-Hadeed Phase II, Gulshan-e-Hadeed Phase III, Steel 
+Town, Quaidabad, Malir, Nata Khan, Nursey, FLeet Club, Lucky Star, Fuwara Chowk, Pakistan 
+Chowk, Light House, Blouton Market, Tower, Dockyard 
+Route #: Kashif Coach 
+Stops: 
+Murad Memon Goth, Jam Goth, Malir 15, Airport, Karsaz, Stadium, Jail Road, Teen Hatti, 
+Garden, Ranchore Lane, Lee Market, Kharadar, Moosa Lane, Baghdadi, Haneef Manzil, Agra Taj 
+Colony 
+Route #: Khan Coach 
+Stops: 
+Maymarabad, P.S Khuwaja Ajmer Nagri, Disco Mour, U.P Mour, Nagan Chowrangi, Sakhi Hasan, 
+Water Pump, Hyderi, Board Office, Nizamabad PetrolPump, Liaquatabad No. 10, Hasan Square, 
+Sabzi Mandi, Jail Road, Jamshed Road, MAzar-e-Quaid, M.A Jinnah Road, Tower 
+Route #: Khush hal Coach 
+Stops: 
+Gulshan-e-Behar, Orangi No. 14, Orangi No. 5, Metro Cinema, Banaras, Valika Mills, Habib Bank 
+Chowrangi, Bara Board, Old Goli Maar, Garden , Plaza Cinema, Jama Cloth, Bolton Market, 
+Tower, P.N.S.C Building 
+Route #: Khyber Coach 
+Stops: 
+Fisheries, Lalabad, Dawood Chowrangi, Quaidabad, Malir, Drigh Road, Karsaz, Baloch Colony, 
+Gora Qabrtustan, Kala Pul, Defence, Abdoz Chowrangi, Gizri, Clifton, Shirin Jinnah Colony 
+Route #: M-5 
+Stops: 
+P.A.F Masroor, Agra Taj, Tower, Aram Bagh, Frere Road, Saddar, Empress Market, Jutland 
+Lines, Nursery, Tariq Road, Bahadurabad, Dhoraji Colony 
+Route #: Madina Coach 
+Stops: 
+Gulshan-e-Behar, Orangi Town No. 6, Orangi Town No.14, Orangi Town No. 13, Orangi Town 
+No. 12, Orangi Town No. 5, Metro Cinema, Abdullah College, Paposh Nagar, Nazimabad Petrol 
+Pump, Liaquatabad No. 10, Numaish, Nursery, F.T.C, Kala Pul, Defence, Akhtar Colony, 
+Qayyumabad, Korangi No. 1, Korangi No. 6, Landhi No. 1, Landhi No. 6, Dawood Chowrangi, 
+Muzafarabad Chowrangi 
+Route #: Marwat Coach 
+Stops: 
+Bhense Colony, Labour Square, P.M.T.F Colony, SESSI Hospital, Landhi Industrial Area, 
+Dawood Chowrangi, Quaidabad, Malir No. 15, Star Gate, Shahra-e-Faisal, Nursery, Shahra-e
+Quaideen, Mazar-e-Quaid, M.A Jinnah Road, Tower, Gulbai, Shershah, Moach Goth, Naval 
+Colony 
+Route #: Mashriq Coach 
+Stops: 
+Muzaffarbad Colony, Gul Ahmed Mills, Dawood Chowrangi, Mansehra Colony, Murtaza 
+Chowrangi, Singer Chowrangi, Chamra Chowrangi, Qayyumabad, Akhter Colony, Kala Pul, Gora 
+Qabristan, Nursery, Shahrah-e-Quaideen, Old Numaish, M.A Jinnah Road, 7th Day Hospital 
+Route #: Mehfooz Coach 
+Stops: 
+Surjani Town No. 1, Surjani Town No. 2, Surjani Town No. 3, Surjani Town No. 4, Surjani Town 
+No. 5, Surjani Town No. 6, Nai Abadi, 5-A, 5-E, Saleem Centre, Nagan Chowrangi, Sakhi Centre, 
+Hyderi, Board Office, Nazimabad, Golimar, Lasbella, Garden, Ranchore 
+Route #: Mehran Coach 
+Stops: 
+Gulashan-e-Hadeed, Quaidabad, Malir, Nursery, Shahrah-e-Quaideen, 7th Day Hospital, City 
+Court, Tower, West Wharf 
+Route #: Muslim Coach 
+Stops: 
+Gulshan-e-Hadeed, Pipri, Quaidabad, Malir Halt, Shahrah-e-Faisal, Karsaz, Nursery, Gora 
+Qabristan, Jinnah Hospital, Askari Appartment, Cantt Station, Frere Hall, Fuwara Chowk, I.I 
+Cundrigar Road, Tower, Keamari, Shirin Jinnah Colony, CLifton Casino 
+Route #: N-1 
+Stops: 
+Scout Colony, Rashid Minhas Road, Gulshan, New Dhoraji Colony, Qyub Manzil, Imam Hospital, 
+Dastagir No. 9, Aliabad, Azizabad, Hussainabad, Gharibabad, Liaquatabad, Post Office, Firdous 
+Colony, Golimar Chowrangi, Jehangirabad, Bara Board, Pakistan Quarters, Garden, Nishter 
+Road, Juuna Market, Lee Market, Khajoor Market, Kakri Road, Gymkhana Club, Kharadar, 
+Tower, West Wharf Road 
+Route #: N-3 
+Stops: 
+Asif Centre Super Highway, Water Pump, Sohrab Goth, Aisha Manzil, Karimabad, Liaquatabad, 
+Teen Hatti, Lasbela House, Garden, Ram Swami, Civil Hospital, West Wharf, Dockyard 
+Route #: N-4 
+Stops: 
+Islam Nagar, Faqir Colony, Mominabad, Metroville, Fronteir Colony, Bhawani Challi, S.I.T.E 
+Police Station, Ghani Chowrangi, Shershah, Gulbai, Mauri Pur, Tower, Keamari, Masan Road, 
+Shirin Jinnah Colony, Shahra-e-Ghalib Chowrangi, Shahra-e-Firdousi, Mazar Abdullah Ghazi, 
+Khayaban-e-Shamsheer, Saudi Embassy, Khaliquzzaman Road, Punjab Colony, Sunset 
+Bulivard, Corongi Road 
+Route #: N-5 
+Stops: 
+Naval Colony, Fareed Colony, Urdu Chowk, Orangi No. 10, Orangi No. 5, Metro, Banaras, Habib 
+Bank, Shershah, Gulbai, Mauri Pur, Tower, M.T Khan Road, P.I.D.C, Cantt Station, Jinnah 
+Hospital, Kala Pul, Defence Society, Akhter Colony, Quyumabad Chowk, Buscuit Factory, 
+Chamra Chowrangi 
+Route #: Nasir Coach 
+Stops: 
+Surjani Town Sector 10, Kala School, U.P Society, Nagan Chowrangi, Sohrab Goth, Karimabad, 
+Liaquatabad, Numaish, Shaharh-e-Quaideen, F.T.C, Gora Qabristan, Kala Pul, Jinnah Hospital, 
+Askari Appartment, Cantt Station, Ch. Khaliquzzaman Road, Gizri 
+Route #: National Pakhtoon Coach 
+Stops: 
+Gulshan-e-Behar, Orangi Town No. 14, Orangi Town No. 13, Orangi Town No. 8, Orangi Town 
+No. 7, Orangi Town No. 1, Kasba Mour, Banaras Chowk, Paposh Nagar, Nazimabad No. 7, 
+Petrol Pump, Liaquatabad No. 10, Hasan Square, University Road, N.I.P.A, Rashid Minhas, 
+Dirigh Road, Shahrah-e-Faisal, Model Colony, Saudabad, Khokrapar No.1 and No. 4, Chaman 
+Colony 
+Route #: New Afridi Coach 
+Stops: 
+Bhense Colony, PMTF Quaidabad, Mansehra Colony, Murtaza Chowrangi, Godown Chowrangi, 
+Qayyumabad, Defence Mour, Punjab Chowrangi, Saudi Embassy, Mazar Abdullah Shah Ghazi, 
+Shirin Jinnah Colony, Mason Road, Keamari, Post Office, Tower, Agra Taj Colony, Gulbai, 
+Shershah, Site Police Station, Habib Chowrangi, Metroville, Mominabad, Faqir Colony, Gulshan
+e-Ghazi 
+Route #: New Five Star Coach 
+Stops: 
+Muhajir Camp, Faquir Colony, Metroville, Habib Bank, Nazimabad, Liaquatabad No. 10, Hasan 
+Square, Sabzi Mandi, Alamgir Road, Bahadurabad, Tariq Road, Gora Qabristan, Kala Pul, 
+Qayyumabad, Akhtar Colony, Bhittai Colony, Ibrahim Haidery 
+Route #: P-8 
+Stops: 
+Dehli Saudagar Colony, Malir Scheme No. 1, Azimpura, Shah Faisal Colony No. 3, Drigh Colony 
+No. 2, Drigh Colony No. 1, Natha Khan Goth, Drigh Road, Station, Jail Road, Teen Hatti, 
+Liaquatabad, Post Office, Nazimabad No. 1, Nazimabad No. 2, Habib Bank, Liaquatabad, 
+No.10,Liaquatabad, No.4, Gujjar nala, Petrol Pump,Nazimabad No.1,Nazimabad No.2,Habib 
+Bank, Valika Mills, Pathan Colony,Bhains Colony, Qasba Mour, Orangi No.1,Orangi No.7,Orangi 
+No.13,Orangi No.14,Gulshan-e-Bihar 
+Route #: P-9 
+Stops: 
+Memom Goth, Jama Goth, Mulla Issa, Old Thana, Asso Goth, Dond Goth, Shahra-e-Rasisal, 
+Drigh Road, Station, Dalmia, Cement Factory, National Stadium, Jail Road, P.I.B Colony, Teen 
+Hatti, Lasbela, Garden, Shoe Market, Ranchore Lane, Haji Camp, Lee Market,Chakiwara, 
+Shershah,R.C.D Highway 
+Route #: Prime Coach 
+Stops: 
+Gulshan-e-Hadeed Phase II, Gulshan-e-Hadeed Phase I, Steel Town, Pipri, Bhense Colony, 
+Quaidabad, Malir Halt, Star Gate, Karsaz, Nursery, F.T.C, Fleet Club, Station, Main Clifton Road, 
+Mazar Abdullah Shah Ghazi, Kinara Hotel 
+Route #: Q 
+Stops: 
+Hussain D'Silva Town, Paposh Nagar, Bara Maidan, Chota Maidan, Chowrangi No. 2, Golimar, 
+Nazrul Islam Road, M.A Jinnah Road, Keamari 
+Route #: Qalandari Coach 
+Stops: 
+Surjani Town, Do Minute Chowrangi, Kala School, U.P Society. U.P Mour, Nagan Chowrangi, 
+Hyderi, Board Office, Lasbella, Guru Nadir, M.A Jinnah Road, Tower, Fishries 
+Route #: P-3 
+Stops: 
+Surjani Town Sector 7-D, Faizabad Sector 7-A, Faizabad Sector 7-B, Faizabad Sector 4-A, 
+Muslimabad, U.P Soceity, Nagan Chowrangi, Power House, Al-Noor Society, Gulberg, Water 
+Pump, Aisha Manzil, Karimabad, Liaquatabad No. 10, Teen Hatti, Lasbela, Garden,Ranchori line, 
+Purran Hagi Camp, Lee Market,Kharadar, Tower, 
+Route #: P-4 
+Stops: 
+Naval Colony, Moach Goth, Hub River Road, Shershah, Gulbai, Wazir Mansion, Jamat Khana, 
+Tower, City Post Office, Jama Cloth Market, M.A Jinnah Road, Saeed Manzil, Numaish, Shahra
+e-Quaiden, Khaled Bin Walid Road, Shaheed-e-Millat Road, Baloch Colony, Mehmodabad No.6 
+Route #: P-5 
+Stops: 
+Bhense Colony, Khokhrapar No. 1, Khokhrapar No. 4, Saudabad, Liaquat Market, Malir City, 
+Faisal Road, Karsaz, Stadium, New Town, Jail Road, Teen Hatti, Liaquatabad No. 10, Petrol 
+Pump, Nazimabad No. 2, Baramaidan, Paposh Nagar, Abdullah College, Banaras Colony, Qasba 
+Mour ,Korangi No.7,Korangi No.8,Korangi No.13,Korangi No.14 
+Route #: P-6 
+Stops: 
+Noorani Masjid Block 20 Fedral B. Area, Gulberg, Water Pump, Nasirabad, Aisha Manzil, 
+Dastagir, Azizabad, Gharibabad, Liaquatabad No. 10, Teen Hatti, Jail Road, New Town, P.A.F 
+Stop Gate, Nafees Cinema, Saudabad, Khokhrapar No. 6 
+Route #: P-7 
+Stops: 
+Khokhrapar, Saudabad, Tanki, Kala Board, Malir Halt, Star Gate, Shahra-e-Faisal, Karsaz, 
+Stadium, Sabzi Mandi, Hassan Square, Liaquatabad No. 10, Nazimabad, Habib Bank, Valika 
+Mills, Manghopir Road, S.I.T.E, Metriville
